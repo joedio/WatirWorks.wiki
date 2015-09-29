@@ -1,4 +1,4 @@
-= Selecting an Editor / IDE
+#Selecting an Editor / IDE
 
 You can use any text editor, be it notepad, vi, or whatever to write ruby code. And once written you can
 run that Ruby code from a Console window, but there are some free (and safe),
@@ -17,7 +17,7 @@ OpenSource and Free Editors/IDE's:
 * TestWise (Community Edition) - A Watir Development Environment with a Recorder
 * SciTE - The Scintilla Text Editor
 
-== Eclipse 
+## Eclipse 
 * Eclipse  is a Free IDE
 * Web site: https://eclipse.org/downloads/
 * Supports editing of HTML, Java, Java Script, Ruby, Python, Jython, and a many others
@@ -39,7 +39,7 @@ Notes:
    * Enter the URI for the DLT:  http://download.eclipse.org/technology/dltk/updates/
   * Follow the prompts and restart
 
-== FreeRIDE - A Free Ruby IDE written in Ruby
+## FreeRIDE - A Free Ruby IDE written in Ruby
 * FreeRIDE is Open Source
 * Web site:	http://freeride.rubyforge.org/wiki/wiki.pl
 * Is a more robust editor than SciTE, but not a robust an IDE as Eclipse
@@ -60,7 +60,7 @@ Downside:
 * Does NOT include Spell Checker
 * When running test files (like those in the WatirWorks unittests), which have multiple test cases, it only runs the first test case.
 
-== RDE - The Ruby Development Environment
+## RDE - The Ruby Development Environment
 * RDE is Open Source
 * Web site:	http://homepage2.nifty.com/sakazuki/rde_en/index.html
 * Is a more robust editor than SciTE
@@ -83,7 +83,7 @@ Notes:
 * To use local help, Download and Unzip rubymanen_20070805.zip to get rubymanen.chm, and then point to it via RDE's GUI configuration page. Recommend saving at C:\Program Files\RDE\doc\rubymanen.chm
 * The local help may not work with Vista or Windows7 as MS no longer supports WinHlp32.exe. For details see: http://support.microsoft.com/kb/917607
 
-== SciTE - The Scintilla Text Editor
+## SciTE - The Scintilla Text Editor
 * SciTE is Open Source
 * Web Site:	http://www.scintilla.org/SciTE.html
 * A good start as a first editor if you are a newbie
@@ -106,7 +106,7 @@ Downside:
 Notes:
 * Recommend you skip installing the version of SciTE bundled with the Ruby1.8.6 One-click-installer on windows and then download and use the current SciTE version instead.
 
-== TestWise (Community Edition)
+## TestWise (Community Edition)
 
 If you're looking for an Free Ruby Testing IDE with a recorder for Watir, check out TestWise.
 Haven't had much time to look at it but appears to be rich, well built, an of interest.
@@ -129,13 +129,13 @@ Downside:
 * Difficult to control execution of tests NOT developed in the TestWise framework
 * Ruby output to STDOUT does NOT appear in the TestWise Console for test NOT developed in TestWise
 
-== SciTE Customization
+## SciTE Customization
 
 Here are some customization to SciTE's property files you may wish to consider in order to access additional capabilities from within SciTE. There are many more that the ones noted here.
 SciTE's property files are accessible under SciTE's Options menu.
 * A good place to find out more is the Web site:	http://www.scintilla.org/SciTEDoc.html
 
-=== SciTEGlobal.properties - Apply these settings to the proper locations within the file:
+### SciTEGlobal.properties - Apply these settings to the proper locations within the file:
 
    # Globals
    toolbar.visible=1
@@ -154,7 +154,7 @@ SciTE's property files are accessible under SciTE's Options menu.
    # Behavior
    autocompleteword.automatic=1    # Activate the auto-complete feature
 
-=== ruby.properties - Add the following lines to the bottom of the file:
+### ruby.properties - Add the following lines to the bottom of the file:
 
    ####################################
    # BEGIN - WatirWorks additions to tools menu for Ruby files
