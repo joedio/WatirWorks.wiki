@@ -1,4 +1,4 @@
-= Introduction
+# Introduction
 
 Welcome to WatirWorks. I'm presuming that you are a QA Tester trying to use
 Ruby/Watir to automate a Web application, and that you're relatively new to the
@@ -32,7 +32,7 @@ Enjoy,
 
 Joe
 
-= Naming scheme
+# Naming scheme
 
 Before you write your first test its a good idea, a best practice if you will,
 to follow a consistent naming scheme.
@@ -43,7 +43,7 @@ spending little time up front on planning and setting up your standards , versus
 the longer time  spent down the road, not to mention the confusion that will most
 likely occur.
 
-===  Variable Names
+##  Variable Names
 
 * Names must be unique
 * Contain no spaces, or reserved words
@@ -77,7 +77,7 @@ likely occur.
 * Local variables:� Start with a lower case letter or underscore.
      e.g. sMyString = "Hello"
 
-=== File Names
+## File Names
 
 * Names must be unique
 * Contain reserved characters. Prefer to not use spaces as well
@@ -95,7 +95,7 @@ likely occur.
      WF-MyApp-001_test.rb  will be run before  WF-MyApp-002_test.rb
 * Any other support files or libraries should NOT use the _test.rb or _testsuite.rb ending.
 
-=== Test Class and Test Case Names
+### Test Class and Test Case Names
 
 When the Ruby/Watir Test::Unit::TestCase  method is used, (especially when running
 a multitude of test files as a test suite), its important to name each test class
@@ -112,7 +112,7 @@ and test case properly.
   does not impact the running order, but the test case name does!
 
 * The names of test cases within a Ruby/Watir Test::Unit::TestCase class MUST
-  begin with "test". Again associate the name each test case with the class
+  begin with "test_". Again associate the name each test case with the class
   containing it. The individual test cases are run in alphabetical order.
   When running multiple test files from a test suite the names of the test cases
   does impact the running order. The Ruby/Watir Test::Unit::TestCase runs them
@@ -121,7 +121,7 @@ and test case properly.
   properly. For example: test_MyApp_WF_001_AddUser_NewUser
 
 
-=== Method Names
+## Method Names
 
 As you write you own methods stick to a naming scheme. WatirWorks has tried to
 follow those used by Ruby and Watir, namely:
@@ -136,7 +136,7 @@ follow those used by Ruby and Watir, namely:
 * Method names start with a verb (find_, get_, show_, is_, read_, etc)
 * Methods that return a BOOLEAN end with a question mark ?
 
-== Comment and File layout
+## Comment and File layout
 
 When writing comments, as with any written document, keep your audience in mind.
 In this case my audience is the nubbie to Ruby/Watir as well as myself when I
@@ -179,7 +179,7 @@ the test hits an unexpected fault condition you can more easily know what was go
 on up to the point of failure.
 
 
-== WatirWorks Test Suite and Test File Execution
+## WatirWorks Test Suite and Test File Execution
 
 When using WatirWorks you can run any Test File individually, or aggregated into
 set of tests run as a Test Suite.
@@ -192,7 +192,7 @@ save output files (logs, screen captures, etc.) to the file system's TEMP locati
 WatirWorks uses the /tmp directory as the default location for saving output files, on Windows
 it defaults to the %TEMP% directory. Of course you can specify other locations if you wish.
 
-=== Layout
+### Layout
 
 Its suggested that you combine similar tests into separate folders. Store all Workflow tests
 into a "Workflow" folder under your test folder for that application. Put Access tests into
@@ -215,7 +215,7 @@ For example:
    MyApp_WF_TC2_test.rb
 
 
-=== Test Suite Execution
+### Test Suite Execution
 
 Run any individual test directly from its folder, or run a set of tests as a suite by
 running the testsuite.rb file, which will collect a list of all *_test.rb files located
@@ -274,9 +274,9 @@ alphabetically before "004_RemoveAllUsers".
 
 
 
-== Test Flow Control
+## Test Flow Control
 
-=== WatirWorks Test Suite Control
+### WatirWorks Test Suite Control
 From time to time you may need to exclude a test file, or test case from
 execution. Here are a few ways to do that.
 
@@ -312,7 +312,7 @@ execution. Here are a few ways to do that.
   for the longer more in depth testing you run at level 4, and only run the
   level 5 tests occasionally.
 
-=== Test Case Control
+### Test Case Control
 
 To control the execution of individual test cases you have a few options.
 
@@ -363,7 +363,7 @@ test case to exclude. For example:
   The initial setup of this process is more involved, but it saves a lot of
   time in the log run. Remember to keep the data file under source control
 
-=== Test Trial Control
+### Test Trial Control
 
   An individual test case can be coded to try several different but associated sets
   of data as a single trial. For example try a variety of First and Last names when adding users.
@@ -406,7 +406,7 @@ test case to exclude. For example:
   you can format the spreadsheet as necessary and read it in.
   Remember to keep the data file under source control.
 
-== Best Practices
+## Best Practices
 
 Here some additional info for you.
 
