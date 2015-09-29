@@ -1,6 +1,6 @@
 = Welcome to WatirWorks!
 
-== Introduction
+# Introduction
 
 WatirWorks is a test toolkit for Ruby, & Watir Webdriver
 
@@ -49,7 +49,7 @@ WatirWorks also contains:
 WatirWorks runs on the Windows platforms supported by Ruby and Watir Webdriver, and under the web browsers supported by Watir Webdriver.
 It has been tested on Windows, OS, and Linux (Ubuntu and Debian)
 
-= WatirWorks Examples
+# WatirWorks Examples
 
 WatirWorks contains examples of tests, some of which are data driven. Those data driven examples read data from the spreadsheets of a MS Excel workbook.
 Allowing the control of the test execution as well as the testing data from the workbook. Thus the test run can be customized by editing the workbook and not having to edit multiple test files.
@@ -69,7 +69,7 @@ Current examples include:
 The WatirWorks examples reside under the folder:
      <RubyInstallDir>\lib\ruby\gems\<ruby-version>\gems\WatirWorks-<version>\examples\
 
-= WatirWorks Unit Tests
+# WatirWorks Unit Tests
 
 The Unit tests can be run using an IDE like SciTE, RDE or Eclpise, or run from a cmd shell. They can be run individually, or run collectively as a WatriWorks testsuite.
 To run them collectively as a testsuite run UnitTest_Testsuite.rb, otherwise run the individual test file (*.unittest.rb).
@@ -89,7 +89,7 @@ The unit tests for WatirWorks reside under the folder:
      <RubyInstallDir>\lib\ruby\gems\<ruby_version>\gems\WatirWorks-<version>\unittests
 
 
-= SETUP
+# SETUP
 
 Prerequisites: Ruby2.2.2, WatirWebdirver0.8.0
 
