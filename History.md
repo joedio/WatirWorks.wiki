@@ -1,14 +1,14 @@
-= WatirWorks 0.2.0   Oct. 2015
+# WatirWorks 0.2.0   Oct. 2015
 
-= New features
+## New features
   * Ported to Ruby-2.2.2
   * Supports Watir Webdriver (v0.8.0)
   * Dropped support for Watir, (now only supporting Watir-Webdriver)
   * Dropped methods which are now included in Watir Webdriver (i.e. #browser.maximize)
 
-= WatirWorks 0.1.4   Sep. 2011
+# WatirWorks 0.1.4   Sep. 2011
 
-== New Features
+## New Features
   * Initial port for working with Watir-WebDriver or with Watir / Firewatir
   * WatirWorks_Utilites, and WatirWorks-RefLib work with JRuby.
     Due to Watir not being supported under JRuby, other WatirWorks modules are unable to be supported under JRuby.
@@ -23,9 +23,7 @@
   * Methods to check the browser type now work with either Watir / Firewatir or Watir-WebDriver: is_ie?(), is_firefox?()
   * Added methods to check the browser type with Watir-WebDriver: is_chrome?(), is_android?(), is_opera?(), is_safari?()
 
-
-
-== Fixes
+## Fixes
   * Update several Watir command to v1.9.2 syntax (some were deprecated in Watir v1.6.x):
     Camel cased methods replaced:
       Container#checkBox  = checkbox
@@ -44,13 +42,13 @@
   * Removed screen capture dependency from functions: is_TextIn_SpanClass(), is_TextIn_SpanID(),is_TextIn_SpanIndex(),is_TextIn_SpanXpath()
   * Removed screen capture dependency from functions: is_TextIn_TableClass(), is_TextIn_TableID(),is_TextIn_TableIndex(),is_TextIn_TableXpath(), is_TextIn_TableName()
 
-== Deprecated:
+## Deprecated:
   * display_browser_env(), get_doc_app_version()
   * get_hwnd_js_dialog()
   * handle_js_dialog()
   * Deprecated library Xls.rb, and methods parse_spreadsheet_xls(), parse_workbook_xls()
 
-== Known issues
+## Known issues
   * Watir 1.9.2 has no equivalent for these deprecated Watir methods:
       Watir::Checkbox.getState # Removed its use in WatirWorks
       Watir::Radio.getState    # Removed its use in WatirWorks
@@ -79,33 +77,33 @@
     * Reliability issues connecting to Opera
     * SafariWatir can not access the Browser's Status bar, hard coded a 2 sec. sleep for Safari in wait_until_status() which is not reliable.
 
-= WatirWorks 0.1.3   Aug. 2011
+# WatirWorks 0.1.3   Aug. 2011
 
-== New Features
+## New Features
   * Added support for determining if Firefox 4 or 5 is installed.
-== Bug Fixes
+## Bug Fixes
   * Put all extensions of the classes Watir:Element and Watir:IE into watirworks_win-utilites.rb
   * Edited exit_browsers() to cover platforms currently not supported by RAutomation
 
-== Known issues
+## Known issues
   * IE hangs when using methods moveBy(), moveTo(), resizeBy(), resizeTo(), scrollBy()
   * parse_spreadsheet() - Reading to end of contents (not just to first row starting with a blank cell) is not working properly
   * Some unittests (watirworks_spreadsheet_unittest.rb, watirworks_xls_unittest.rb), run OK from the command line but will fail when run from within Eclipse.
 
-= WatirWorks 0.1.2   July 2011
+# WatirWorks 0.1.2   July 2011
 
-== New Features
+## New Features
   * None
-== Bug Fixes
+## Bug Fixes
   * generate_testcode_html_tag_attributes(), display_watirworks_env(), capture_results(), minimize_ruby_console()
 
-== Known issues
+## Known issues
   * IE hangs when using methods moveBy(), moveTo(), resizeBy(), resizeTo(), scrollBy()
   * parse_spreadsheet() - Reading to end of contents (not just to first row starting with a blank cell) is not working properly
 
-= WatirWorks 0.1.1
+# WatirWorks 0.1.1
 
-== New Features
+## New Features
   * Updated for Ruby1.8.7, and Watir 1.9.0
   * Switched to use of rAutomation instead of AutoIt
   * Added methods for use with roo.rb,  parse_spreadsheet(), parse_workbook(). Roo.rb is is a library for reading Excel (.xls, .xlsx) or OpenOffice(.ods) workbooks without Excel or OpenOffice installed.
@@ -113,18 +111,18 @@
   * Removed library XlsEx.rb, since it was not used by WatirWorks
   * Added installation dependencies for WatirWorks gem, including roo.rb and its sub-dependencies.
 
-== Bug Fixes
+## Bug Fixes
   * RDoc cleanup, typos and such
   * Updated method display_watir_env() to use Waitr::VERSION as set in Commonwatir
   * Rearranged unittests. Moved tests form some methods to more logical files.
 
-== Known issues
+## Known issues
   * IE hangs when using methods moveBy(), moveTo(), resizeBy(), resizeTo(), scrollBy()
   * parse_spreadsheet() - Reading to end of contents (not just to first row starting with a blank cell) is not working properly
 
-= WatirWorks 0.1.0
+# WatirWorks 0.1.0
 
-== New Features
+## New Features
 
 This is the initial public release of WatirWorks so everything is a new feature including:
 
@@ -153,13 +151,13 @@ This is the initial public release of WatirWorks so everything is a new feature 
     * Support files for the Site Monitor and the Example files
   * The WatirWorks Unit tests
 
-== Bug Fixes
+## Bug Fixes
 
 * N/A as this is the initial release
 
-== Known issues
+## Known issues
 
-=== Watir/FireWatir
+### Watir/FireWatir
 * click_no_wait - Issues with Ruby 1.8.7, Issues with JSDialogs on Vista -
   http://jira.openqa.org/browse/WTR-320
 * Nested tables - http://jira.openqa.org/browse/WTR-26
@@ -182,4 +180,3 @@ This is the initial public release of WatirWorks so everything is a new feature 
   http://jira.openqa.org/browse/WTR-441
 * Error message on Ubuntu - "Gdk-WARNING **: XID collision, trouble ahead"
   http://ubuntuforums.org/showthread.php?p=7506398
-=end
