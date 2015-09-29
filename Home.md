@@ -6,5 +6,6 @@ WatirWorks is a collection of information and utilities written in Ruby and Wati
 
 * Ruby info = http://ruby-doc.org/core-2.2.0/
 * WatirWebdriver info = http://watirwebdriver.com/
+* Ruby Version Manager (RVM) info = https://rvm.io/
 
 Copyright (c) 2008-2015, Joe DiMauro All rights reserved.
