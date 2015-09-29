@@ -421,12 +421,12 @@ Here some additional info for you.
 * Don't blindly accept default values in the AUT that affect the flow of the test.
   They can have the nasty habit of changing from release to release.  So have
   the test validate their setting, or always set them as your test requires.
-* Run�your test from the local filesystem,�but save them on a server
+* Run your test from the local filesystem, but save them on a server
 * Use Source Control for you tests and all support files (e.g. spreadsheets, data files, etc.)
 * Work and run from a copy of the original file, don't work or run directly from the original file.
 * Design test so that they can also be executed across application environments,
   (i.e. Production, Development, QA)
-* For AUT's that require a login, don't use you own account's�credentials.
+* For AUT's that require a login, don't use you own account's credentials.
   Set up an account explicitly for the test to use.
     * Make test account independent, use variables and wildcards where possible
     * Combine commonly used tasks into methods where possible
@@ -442,5 +442,5 @@ Here some additional info for you.
     * Save results from a test, such as log files, screen captures, output files,
       etc. into a common location that is separate from the test files.
 
-Copyright (c) 2008-2010, Joe DiMauro
+Copyright (c) 2008-2015, Joe DiMauro
 All rights reserved.
