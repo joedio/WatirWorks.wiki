@@ -1,6 +1,6 @@
-= WatirWorks Site Monitor
+# WatirWorks Site Monitor
 
-== Summary:
+## Summary:
 
 The Site Monitor is a data driven program that can be user configured to monitor
 multiple Web sites for accessibility, and send an email notifications if any of
@@ -13,7 +13,7 @@ Data for the script is read from an Excel workbook which the user updated with i
 * The email server's access information
 * The email accounts to contact when a web site is inaccessible
 
-=== Files:
+### Files:
 
 * site_monitor.rb      - The main program that reads the configuration file,
   performs the web site monitoring, and sends email's when a monitored site is down.
@@ -27,7 +27,7 @@ Data for the script is read from an Excel workbook which the user updated with i
 * example_site_monitor.log -  Example of the site_monitor.log file from a run with Google & Yahoo passing & 1 failure
 * example_email.txt        -  Example email sent from that failure
 
-=== Setup:
+### Setup:
 
 1. The system running the Site Monitor needs Ruby, Watir and WatirWorks properly installed
 2. Copy the files in WatirWork's site_monitor folder to a writable directory on the local file system. For example:
@@ -39,7 +39,7 @@ Data for the script is read from an Excel workbook which the user updated with i
 4. (Optional) Create a Scheduled Tasks to run the batch file (see below).
 5. Periodically prune the output files stdout.txt, and site_monitor.log, so that they don't fill up the file system!
 
-=== Creating a Scheduled Task:
+### Creating a Scheduled Task:
 
 Note: These instructions were written for Windows XP but should be similar in other versions of Windows.
 
@@ -64,7 +64,7 @@ Note: These instructions were written for Windows XP but should be similar in ot
       "Open advanced properties for this task when I click Finish".
       Select Finish.
 
-=== Configuring the Scheduled task:
+### Configuring the Scheduled task:
 
 1. Go to the task's setting page either by; checking the checkbox at the end of
    the last step, or by Selecting on the task from
@@ -92,5 +92,5 @@ Note: These instructions were written for Windows XP but should be similar in ot
 6. When all settings have been configured to your liking, select OK
       Note: You may be prompted for your password.
 
-Copyright (c) 2008-2010, Joe DiMauro
+Copyright (c) 2008-2015, Joe DiMauro
 All rights reserved.
