@@ -1,10 +1,9 @@
 = Welcome to WatirWorks!
+A test toolkit for Ruby, & Watir Webdriver
 
 # Introduction
 
-WatirWorks is a test toolkit for Ruby, & Watir Webdriver
-
-Its a collection of information and utilities written in Ruby and Watir Webdriverfor developing and executing automated tests.
+WatirWorks is a collection of information and utilities written in Ruby and Watir Webdriverfor developing and executing automated tests.
 Its focused at testers who are just starting to use Ruby/Watir Webdriver. As such it is highly documented to help get folks on board. While
 Ruby and Watir Webdriver to some extent are more of a programming language than a toolkit WatirWorks aims to provide several tools for your
 toolkit.
@@ -43,7 +42,7 @@ WatirWorks also contains:
   * TestWise - A Watir Development Environment with a recorder
   * RDE - The Ruby Development Environment
   * FreeRIDE - A Ruby IDE written in Ruby
-  * Aptana RadRails - Aptana Studio with a plug-in for the Ruby on Rails Development Environment
+  * Eclipse - Eclipse with a plug-in for the Dynamic Language Toolkit (DLT)
 * Unit tests and Example files for WatirWorks
 
 WatirWorks runs on the Windows platforms supported by Ruby and Watir Webdriver, and under the web browsers supported by Watir Webdriver.
