@@ -34,7 +34,7 @@ Downside:
 
 Notes:
 * Once downloaded and installed Eclpise still needs the Dynamic Languages Tool Kit (DLTK) plug-in:
-  * From Aptana Studio (v2.0.4) select: Help -> Install New Software...
+  * From Eclipse select: Help -> Install New Software...
   * Select: Add
    * Enter the URI for the DLT:  http://download.eclipse.org/technology/dltk/updates/
   * Follow the prompts and restart
@@ -46,7 +46,7 @@ Notes:
 * At a Beta stage of development (when this was written)
 * Available for Windows, Linux, OSx
 * Does NOT support multiple languages, only Ruby
-* Has a medium footprint, so it opens and loads not quite as fast as SciTE or RDE, but faster than AptanaStudio
+* Has a medium footprint, so it opens and loads not quite as fast as SciTE or RDE, but faster than Eclipse
 * Customizable via GUI configuration page
 * Help provided by local html files
 * Small user base, no support group   http://rubyforge.org/projects/freeride/
@@ -191,13 +191,13 @@ SciTE's property files are accessible under SciTE's Options menu.
    # Windows = 2
    command.5.subsystem.$(file.patterns.rb)=2
 
-   # Open current file in a separate Editor (Aptana),
+   # Open current file in a separate Editor (Eclipse),
    # and reload in SciTe after saving the file in that Editor
    #
-   command.name.6.$(file.patterns.rb)=Aptana ...
+   command.name.6.$(file.patterns.rb)=Eclipse ...
    # Command to run   # Uncomment the proper line after modifying for your OS's installation
-   #command.6.$(file.patterns.rb)=C:\Program Files\Aptana Studio 3.0\Aptana\AptanaStudio.exe $(FileNameExt)  # Win2k, WinXP
-   #command.6.$(file.patterns.rb)=C:\Users\<USER>\AppData\Local\Aptana Studio 3.0\Aptana\AptanaStudio.exe $(FileNameExt)  # Vista, Win7
+   #command.6.$(file.patterns.rb)=C:\Program Files\Eclipse\eclipse.exe $(FileNameExt)  # Win2k, WinXP
+   #command.6.$(file.patterns.rb)=C:\Users\<USER>\AppData\Local\Eclipse\eclipse.exe $(FileNameExt)  # Vista, Win7
    # Reload the modified file in SciTE
    command.is.filter.6.$(file.patterns.rb)=1
    # Windows = 2
